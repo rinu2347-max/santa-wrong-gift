@@ -68,7 +68,8 @@ def main(argv: list[str] | None = None) -> int:
         print(entry)
     else:
         print(entry)
-    return 0 if ok else 0  # fallback guarantees a valid entry; never fail the run
+    # The fallback guarantees a valid entry, so a run never fails.
+    return 0
 
 
 if __name__ == "__main__":
