@@ -29,6 +29,12 @@ A one-line text entry for the make.fun bounty
 - **Callback punchline:** "Please don't ride it to school" turns the wrong object into a final visual joke instead of ending on the explanation.
 - **Headroom by design:** at 128 characters it stays punchy rather than padding to the 160 limit.
 
+Drafts considered and rejected: Rudolph eating the gift tags (excuse
+without a wrong-gift payoff), elves swapping labels during a cocoa break
+(funny, but generic), and a reindeer-union tag shuffle (setup ate the
+punchline). The glasses/cookie-jar version won because the excuse, the
+swap, and the callback all fit in one breath.
+
 ## Run
 
 ```bash
