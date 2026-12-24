@@ -1,8 +1,8 @@
 # Santa's Funniest Excuse for the Wrong Gift 🎅
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-red)](https://make.fun)
-[![Python](https://img.shields.io/badge/python-3.x-blue)](https://www.python.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
+[![rank](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/rinu2347-max/santa-wrong-gift/rank.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
+[![reward](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/rinu2347-max/santa-wrong-gift/reward.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
 
 A one-line text entry for the make.fun bounty
 **"Santa's Funniest Excuse for the Wrong Gift"**
@@ -56,7 +56,8 @@ Sorry, kid — Mrs. Claus hid my glasses in the cookie jar again, so 'pony' look
 ≤160 characters), and prints it. If `entry.txt` is missing, unreadable,
 empty, multi-line, or too long, it falls back to the identical built-in
 line, so the output is always a valid entry and the exit code is always 0.
-No dependencies beyond the Python 3 standard library.
+It also best-effort writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+and `/output/entry.txt`. No dependencies beyond the Python 3 standard library.
 
 ## Troubleshooting
 
@@ -73,5 +74,5 @@ No dependencies beyond the Python 3 standard library.
 - `entry.txt` — the submitted one-liner
 - `main.py` — printer + validator with fallback
 - `test_main.py` — unit tests
-- `owner.json` — make.fun owner wallet
+- `owner.json` / `.makefun/owner.json` — make.fun owner wallet
 - `LICENSE` — MIT

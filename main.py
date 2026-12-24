@@ -8,6 +8,7 @@ and exits 0.
 """
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -43,6 +44,21 @@ def load_entry() -> tuple[str, str]:
     return candidate, "entry.txt"
 
 
+def write_outputs(entry: str) -> None:
+    """Best-effort copy to $MAKEFUN_OUTPUT_DIR/entry.txt and /output/entry.txt."""
+    targets = []
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if out_dir:
+        targets.append(Path(out_dir))
+    targets.append(Path("/output"))
+    for target in targets:
+        try:
+            target.mkdir(parents=True, exist_ok=True)
+            (target / "entry.txt").write_text(entry + "\n", encoding="utf-8")
+        except OSError:
+            pass  # stdout is the real output; files are a courtesy
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json", action="store_true", help="emit JSON instead of plain text")
@@ -68,6 +84,7 @@ def main(argv: list[str] | None = None) -> int:
         print(entry)
     else:
         print(entry)
+    write_outputs(entry)
     # The fallback guarantees a valid entry, so a run never fails.
     return 0
 
